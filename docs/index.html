@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Source Design Resources Explorer</title>
+  <style>
+    /* Reset & Base */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-primary: #0d1117;
+      --bg-secondary: #161b22;
+      --bg-tertiary: #21262d;
+      --bg-card: #1c2128;
+      --border-color: #30363d;
+      --text-primary: #e6edf3;
+      --text-secondary: #8b949e;
+      --text-muted: #6e7681;
+      --accent-primary: #58a6ff;
+      --accent-secondary: #238636;
+      --accent-favorite: #f78166;
+      --accent-tag: #8957e5;
+      --shadow: 0 8px 24px rgba(0,0,0,0.4);
+      --radius: 8px;
+      --sidebar-width: 260px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* Layout */
+    .app {
+      display: grid;
+      grid-template-columns: var(--sidebar-width) 1fr;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: var(--bg-secondary);
+      border-right: 1px solid var(--border-color);
+      padding: 24px 16px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    .sidebar-header {
+      margin-bottom: 24px;
+    }
+
+    .sidebar-header h1 {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .sidebar-header p {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    /* Search */
+    .search-container {
+      margin-bottom: 24px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 12px;
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      color: var(--text-primary);
+      font-size: 14px;
+      transition: border-color 0.2s;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    /* Category Navigation */
+    .nav-section {
+      margin-bottom: 24px;
+    }
+
+    .nav-section-title {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .nav-list {
+      list-style: none;
+    }
+
+    .nav-item {
+      margin-bottom: 2px;
+    }
+
+    .nav-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: var(--radius);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .nav-link:hover {
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+    }
+
+    .nav-link.active {
+      background: var(--accent-primary);
+      color: #fff;
+    }
+
+    .nav-link .count {
+      margin-left: auto;
+      font-size: 12px;
+      background: var(--bg-tertiary);
+      padding: 2px 6px;
+      border-radius: 10px;
+    }
+
+    .nav-link.active .count {
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* Favorites Tab */
+    .favorites-tab {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px;
+      background: var(--bg-tertiary);
+      border-radius: var(--radius);
+      margin-bottom: 24px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .favorites-tab:hover {
+      background: var(--bg-card);
+    }
+
+    .favorites-tab.active {
+      background: linear-gradient(135deg, var(--accent-favorite), #ff6b6b);
+    }
+
+    .favorites-icon {
+      font-size: 18px;
+    }
+
+    .favorites-label {
+      font-size: 14px;
+      font-weight: 500;
+      flex: 1;
+    }
+
+    .favorites-count {
+      background: var(--bg-primary);
+      color: var(--accent-favorite);
+      padding: 2px 8px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .favorites-tab.active .favorites-count {
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+    }
+
+    /* Main Content */
+    .main {
+      padding: 32px;
+    }
+
+    .main-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+    }
+
+    .main-title {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .results-count {
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+
+    /* Resource Grid */
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+      gap: 24px;
+    }
+
+    /* Resource Card */
+    .resource-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+
+    .resource-card:hover {
+      border-color: var(--accent-primary);
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .card-header {
+      position: relative;
+    }
+
+    .card-screenshot {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      background: var(--bg-tertiary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .card-screenshot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .favorite-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 36px;
+      height: 36px;
+      background: rgba(0,0,0,0.6);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      transition: all 0.2s;
+    }
+
+    .favorite-btn:hover {
+      background: rgba(0,0,0,0.8);
+      transform: scale(1.1);
+    }
+
+    .favorite-btn.active {
+      background: var(--accent-favorite);
+    }
+
+    .favorite-btn.active .heart {
+      color: #fff;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-category {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--accent-primary);
+      background: rgba(88, 166, 255, 0.1);
+      padding: 4px 8px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .card-description {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    /* Key Specs Table */
+    .key-specs {
+      margin-bottom: 16px;
+    }
+
+    .key-specs table {
+      width: 100%;
+      font-size: 13px;
+    }
+
+    .key-specs td {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .key-specs td:first-child {
+      color: var(--text-muted);
+      width: 100px;
+    }
+
+    .key-specs td:last-child {
+      color: var(--text-primary);
+    }
+
+    .key-specs tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* License Badges */
+    .license-badges {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    .badge-free { background: rgba(35, 134, 54, 0.2); color: #3fb950; }
+    .badge-mit { background: rgba(137, 87, 229, 0.2); color: #a371f7; }
+    .badge-cc { background: rgba(247, 129, 102, 0.2); color: #f78166; }
+    .badge-oss { background: rgba(88, 166, 255, 0.2); color: #58a6ff; }
+
+    /* How to Use Section */
+    .how-to-use {
+      background: var(--bg-tertiary);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .how-to-use-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .use-case {
+      margin-bottom: 12px;
+    }
+
+    .use-case:last-child {
+      margin-bottom: 0;
+    }
+
+    .use-case-title {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--accent-primary);
+      margin-bottom: 4px;
+    }
+
+    .use-case-desc {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Card Actions */
+    .card-actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: #fff;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background: #79c0ff;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+    }
+
+    /* Tags */
+    .tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .tag {
+      font-size: 11px;
+      padding: 3px 8px;
+      background: var(--bg-tertiary);
+      color: var(--text-secondary);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tag:hover, .tag.active {
+      background: var(--accent-tag);
+      color: #fff;
+    }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 64px 32px;
+      color: var(--text-secondary);
+    }
+
+    .empty-state-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    .empty-state-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .app {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        position: fixed;
+        left: -100%;
+        width: 280px;
+        z-index: 100;
+        transition: left 0.3s;
+      }
+
+      .sidebar.open {
+        left: 0;
+      }
+
+      .resource-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 12px 20px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      font-size: 14px;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s;
+      z-index: 1000;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Mobile Menu Toggle */
+    .mobile-menu-btn {
+      display: none;
+      position: fixed;
+      top: 16px;
+      left: 16px;
+      z-index: 101;
+      width: 40px;
+      height: 40px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      cursor: pointer;
+      color: var(--text-primary);
+      font-size: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="mobile-menu-btn" onclick="toggleSidebar()">☰</button>
+
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1>🎨 Design Resources</h1>
+        <p>Open Source Design Explorer</p>
+      </div>
+
+      <div class="search-container">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Search resources..."
+          id="searchInput"
+          oninput="handleSearch()"
+        >
+      </div>
+
+      <div class="favorites-tab" id="favoritesTab" onclick="showFavorites()">
+        <span class="favorites-icon">❤️</span>
+        <span class="favorites-label">My Favorites</span>
+        <span class="favorites-count" id="favoritesCount">0</span>
+      </div>
+
+      <nav class="nav-section">
+        <div class="nav-section-title">Categories</div>
+        <ul class="nav-list" id="categoryNav">
+          <li class="nav-item">
+            <a class="nav-link active" data-category="all" onclick="filterByCategory('all')">
+              <span>All Resources</span>
+              <span class="count" id="count-all">12</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="projects" onclick="filterByCategory('projects')">
+              <span>🏢 Projects</span>
+              <span class="count" id="count-projects">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="icons" onclick="filterByCategory('icons')">
+              <span>🎯 Icons</span>
+              <span class="count" id="count-icons">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="fonts" onclick="filterByCategory('fonts')">
+              <span>🔤 Fonts</span>
+              <span class="count" id="count-fonts">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="images" onclick="filterByCategory('images')">
+              <span>🖼️ Images</span>
+              <span class="count" id="count-images">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="color" onclick="filterByCategory('color')">
+              <span>🎨 Color Tools</span>
+              <span class="count" id="count-color">1</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="css" onclick="filterByCategory('css')">
+              <span>📱 CSS Frameworks</span>
+              <span class="count" id="count-css">1</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="design-reads" onclick="filterByCategory('design-reads')">
+              <span>📚 Design Reads</span>
+              <span class="count" id="count-design-reads">1</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="tools" onclick="filterByCategory('tools')">
+              <span>🛠️ Design Tools</span>
+              <span class="count" id="count-tools">1</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <div class="main-header">
+        <h2 class="main-title" id="mainTitle">All Resources</h2>
+        <span class="results-count" id="resultsCount">12 resources found</span>
+      </div>
+
+      <div class="resource-grid" id="resourceGrid">
+        <!-- Cards will be rendered here -->
+      </div>
+
+      <div class="empty-state" id="emptyState" style="display: none;">
+        <div class="empty-state-icon">🔍</div>
+        <div class="empty-state-title">No resources found</div>
+        <p>Try adjusting your search or filter criteria</p>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // ============================================
+    // RESOURCE DATA
+    // ============================================
+    const resources = [
+      // PROJECTS
+      {
+        id: 'mozilla',
+        name: 'Mozilla Design',
+        category: 'projects',
+        description: 'Makers of Firefox browser with dedicated UX blog showcasing open source design principles and community-driven development.',
+        url: 'https://blog.mozilla.org/ux/',
+        screenshot: '',
+        licenses: ['oss', 'free'],
+        specs: {
+          'Platform': 'Web',
+          'Focus': 'Browser UX',
+          'Community': 'Active'
+        },
+        useCases: [
+          { title: 'Learn UX Patterns', desc: 'Study real-world browser UX decisions and design system approaches.' },
+          { title: 'Open Source Contribution', desc: 'Contribute to Firefox design through their open design process.' }
+        ],
+        tags: ['ux', 'browser', 'community', 'firefox']
+      },
+      {
+        id: 'gitlab',
+        name: 'GitLab Design',
+        category: 'projects',
+        description: 'DevOps platform with comprehensive UX team, design system documentation, and open design collaboration process.',
+        url: 'https://design.gitlab.com/',
+        screenshot: '',
+        licenses: ['oss', 'mit'],
+        specs: {
+          'Platform': 'Web',
+          'Focus': 'DevOps UX',
+          'License': 'MIT'
+        },
+        useCases: [
+          { title: 'Design System Reference', desc: 'Learn from their comprehensive Pajamas design system documentation.' },
+          { title: 'Research Repository', desc: 'Access their UX research and usability studies for insights.' }
+        ],
+        tags: ['devops', 'design-system', 'enterprise', 'git']
+      },
+
+      // ICONS
+      {
+        id: 'fontawesome',
+        name: 'FontAwesome',
+        category: 'icons',
+        description: 'The iconic font and CSS toolkit with thousands of vector icons. Industry standard for web iconography with CDN support.',
+        url: 'https://fontawesome.com/',
+        screenshot: '',
+        licenses: ['free', 'cc'],
+        specs: {
+          'Price': 'Free tier available',
+          'Icons': '10,000+',
+          'Formats': 'SVG, Webfont'
+        },
+        useCases: [
+          { title: 'Quick Icon Implementation', desc: 'Drop in via CDN and use immediately in any web project.' },
+          { title: 'UI Consistency', desc: 'Maintain visual consistency across applications with one icon library.' }
+        ],
+        tags: ['svg', 'webfont', 'cdn', 'popular']
+      },
+      {
+        id: 'tabler-icons',
+        name: 'Tabler Icons',
+        category: 'icons',
+        description: 'Open source SVG icons in a visually consistent pixel-perfect style. MIT licensed with 5,000+ icons.',
+        url: 'https://tabler.io/icons',
+        screenshot: '',
+        licenses: ['mit', 'free'],
+        specs: {
+          'Price': 'Free',
+          'Icons': '5,000+',
+          'License': 'MIT'
+        },
+        useCases: [
+          { title: 'Clean UI Design', desc: 'Use consistent stroke-based icons for modern interface design.' },
+          { title: 'Custom Styling', desc: 'Easily customize colors and sizes with pure SVG code.' }
+        ],
+        tags: ['svg', 'minimal', 'modern', 'stroke']
+      },
+
+      // FONTS
+      {
+        id: 'google-fonts',
+        name: 'Google Fonts',
+        category: 'fonts',
+        description: 'Free web fonts library with 1,500+ open source fonts. Easy integration with Google CDN and font pairing suggestions.',
+        url: 'https://fonts.google.com/',
+        screenshot: '',
+        licenses: ['oss', 'free'],
+        specs: {
+          'Price': 'Free',
+          'Fonts': '1,500+',
+          'Delivery': 'CDN'
+        },
+        useCases: [
+          { title: 'Web Typography', desc: 'Add beautiful typography to any website with one line of code.' },
+          { title: 'Font Pairing', desc: 'Use built-in suggestions for harmonious font combinations.' }
+        ],
+        tags: ['webfont', 'cdn', 'typography', 'popular']
+      },
+      {
+        id: 'league-of-movable-type',
+        name: 'League of Movable Type',
+        category: 'fonts',
+        description: 'Pioneer open source font foundry offering high-quality typefaces for digital and print design projects.',
+        url: 'https://www.theleagueofmoveabletype.com/',
+        screenshot: '',
+        licenses: ['oss', 'free'],
+        specs: {
+          'Price': 'Free',
+          'Focus': 'Quality Fonts',
+          'License': 'OFL'
+        },
+        useCases: [
+          { title: 'Premium Typography', desc: 'Access professionally designed fonts without licensing costs.' },
+          { title: 'Brand Identity', desc: 'Build unique brand identity with distinctive open source typefaces.' }
+        ],
+        tags: ['typography', 'branding', 'print', 'ofl']
+      },
+
+      // IMAGES
+      {
+        id: 'unsplash',
+        name: 'Unsplash',
+        category: 'images',
+        description: 'High-resolution photos from creators worldwide. Free to use for any purpose without attribution required.',
+        url: 'https://unsplash.com/',
+        screenshot: '',
+        licenses: ['free'],
+        specs: {
+          'Price': 'Free',
+          'Media': 'Photos',
+          'License': 'Unsplash License'
+        },
+        useCases: [
+          { title: 'Marketing Materials', desc: 'Source high-quality images for presentations, ads, and social media.' },
+          { title: 'Web Design', desc: 'Find beautiful hero images and background photos instantly.' }
+        ],
+        tags: ['photos', 'stock', 'free', 'high-resolution']
+      },
+      {
+        id: 'pexels',
+        name: 'Pexels',
+        category: 'images',
+        description: 'Free stock photos and videos shared by talented creators. Licensed under Pexels license for commercial use.',
+        url: 'https://www.pexels.com/',
+        screenshot: '',
+        licenses: ['free'],
+        specs: {
+          'Price': 'Free',
+          'Media': 'Photos & Videos',
+          'License': 'Pexels License'
+        },
+        useCases: [
+          { title: 'Video Content', desc: 'Access free stock video footage for marketing and presentations.' },
+          { title: 'Commercial Projects', desc: 'Use freely in client work without attribution requirements.' }
+        ],
+        tags: ['photos', 'videos', 'stock', 'commercial']
+      },
+
+      // COLOR TOOLS
+      {
+        id: 'leonardo',
+        name: 'Leonardo by Adobe',
+        category: 'color',
+        description: 'Color contrast and accessibility tool from Adobe. Generate accessible color palettes that meet WCAG standards.',
+        url: 'https://leonardocolor.io/',
+        screenshot: '',
+        licenses: ['free'],
+        specs: {
+          'Price': 'Free',
+          'Focus': 'Accessibility',
+          'By': 'Adobe'
+        },
+        useCases: [
+          { title: 'Accessible Design', desc: 'Create color systems that meet WCAG contrast requirements.' },
+          { title: 'Theme Generation', desc: 'Generate coherent color themes from a key color.' }
+        ],
+        tags: ['accessibility', 'wcag', 'contrast', 'themes']
+      },
+
+      // CSS FRAMEWORKS
+      {
+        id: 'bootstrap',
+        name: 'Bootstrap',
+        category: 'css',
+        description: 'Most popular CSS framework for building responsive websites. Comprehensive components, grid system, and JavaScript plugins.',
+        url: 'https://getbootstrap.com/',
+        screenshot: '',
+        licenses: ['mit', 'free'],
+        specs: {
+          'Price': 'Free',
+          'License': 'MIT',
+          'Components': '50+'
+        },
+        useCases: [
+          { title: 'Rapid Prototyping', desc: 'Build functional prototypes in hours with pre-built components.' },
+          { title: 'Consistent UI', desc: 'Maintain design consistency across large teams and projects.' }
+        ],
+        tags: ['responsive', 'components', 'grid', 'popular']
+      },
+
+      // DESIGN READS
+      {
+        id: 'dont-make-me-think',
+        name: "Don't Make Me Think",
+        category: 'design-reads',
+        description: 'Steve Krug\'s classic book on web usability. Essential reading for understanding intuitive design principles.',
+        url: 'https://www.sensible.com/dmmt.html',
+        screenshot: '',
+        licenses: [],
+        specs: {
+          'Author': 'Steve Krug',
+          'Focus': 'Usability',
+          'Level': 'Beginner'
+        },
+        useCases: [
+          { title: 'Usability Fundamentals', desc: 'Learn core principles of intuitive interface design.' },
+          { title: 'Team Alignment', desc: 'Share common language for discussing usability decisions.' }
+        ],
+        tags: ['usability', 'book', 'ux', 'fundamentals']
+      },
+
+      // DESIGN TOOLS
+      {
+        id: 'figma',
+        name: 'Figma',
+        category: 'tools',
+        description: 'Collaborative interface design tool with real-time editing. Industry standard for UI/UX design with prototyping capabilities.',
+        url: 'https://www.figma.com/',
+        screenshot: '',
+        licenses: ['free'],
+        specs: {
+          'Price': 'Free tier available',
+          'Platform': 'Web, Desktop',
+          'Collaboration': 'Real-time'
+        },
+        useCases: [
+          { title: 'UI Design', desc: 'Create pixel-perfect interfaces with powerful vector tools.' },
+          { title: 'Design Systems', desc: 'Build and maintain component libraries for team consistency.' }
+        ],
+        tags: ['ui', 'prototyping', 'collaboration', 'design-system']
+      }
+    ];
+
+    // ============================================
+    // STATE MANAGEMENT
+    // ============================================
+    let state = {
+      currentCategory: 'all',
+      searchQuery: '',
+      showFavoritesOnly: false,
+      favorites: JSON.parse(localStorage.getItem('designResourceFavorites') || '[]')
+    };
+
+    // ============================================
+    // INITIALIZATION
+    // ============================================
+    document.addEventListener('DOMContentLoaded', () => {
+      updateFavoritesCount();
+      renderResources();
+      updateCategoryCounts();
+    });
+
+    // ============================================
+    // RENDERING
+    // ============================================
+    function renderResources() {
+      const grid = document.getElementById('resourceGrid');
+      const emptyState = document.getElementById('emptyState');
+
+      let filtered = resources;
+
+      // Filter by category
+      if (state.currentCategory !== 'all') {
+        filtered = filtered.filter(r => r.category === state.currentCategory);
+      }
+
+      // Filter by search
+      if (state.searchQuery) {
+        const query = state.searchQuery.toLowerCase();
+        filtered = filtered.filter(r =>
+          r.name.toLowerCase().includes(query) ||
+          r.description.toLowerCase().includes(query) ||
+          r.tags.some(t => t.toLowerCase().includes(query))
+        );
+      }
+
+      // Filter by favorites
+      if (state.showFavoritesOnly) {
+        filtered = filtered.filter(r => state.favorites.includes(r.id));
+      }
+
+      // Update results count
+      document.getElementById('resultsCount').textContent = `${filtered.length} resource${filtered.length !== 1 ? 's' : ''} found`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.style.display = 'block';
+        return;
+      }
+
+      emptyState.style.display = 'none';
+      grid.innerHTML = filtered.map(renderCard).join('');
+    }
+
+    function renderCard(resource) {
+      const isFavorite = state.favorites.includes(resource.id);
+      const categoryLabels = {
+        'projects': 'Projects',
+        'icons': 'Icons',
+        'fonts': 'Fonts',
+        'images': 'Images',
+        'color': 'Color Tools',
+        'css': 'CSS Frameworks',
+        'design-reads': 'Design Reads',
+        'tools': 'Design Tools'
+      };
+
+      const licenses = resource.licenses.map(l => {
+        const labels = { 'free': 'Free', 'mit': 'MIT', 'cc': 'CC', 'oss': 'Open Source' };
+        return `<span class="badge badge-${l}">${labels[l] || l}</span>`;
+      }).join('');
+
+      const specs = Object.entries(resource.specs).map(([key, value]) =>
+        `<tr><td>${key}</td><td>${value}</td></tr>`
+      ).join('');
+
+      const useCases = resource.useCases.map(uc =>
+        `<div class="use-case">
+          <div class="use-case-title">${uc.title}</div>
+          <div class="use-case-desc">${uc.desc}</div>
+        </div>`
+      ).join('');
+
+      const tags = resource.tags.map(t =>
+        `<span class="tag" onclick="filterByTag('${t}')">${t}</span>`
+      ).join('');
+
+      return `
+        <article class="resource-card" data-id="${resource.id}">
+          <div class="card-header">
+            <div class="card-screenshot">
+              ${resource.screenshot
+                ? `<img src="${resource.screenshot}" alt="${resource.name}">`
+                : `<span>📷 Screenshot placeholder</span>`}
+            </div>
+            <button class="favorite-btn ${isFavorite ? 'active' : ''}" onclick="toggleFavorite('${resource.id}')">
+              <span class="heart">${isFavorite ? '❤️' : '🤍'}</span>
+            </button>
+          </div>
+          <div class="card-body">
+            <span class="card-category">${categoryLabels[resource.category]}</span>
+            <h3 class="card-title">${resource.name}</h3>
+            <p class="card-description">${resource.description}</p>
+
+            ${licenses ? `<div class="license-badges">${licenses}</div>` : ''}
+
+            <div class="key-specs">
+              <table>${specs}</table>
+            </div>
+
+            <div class="how-to-use">
+              <div class="how-to-use-title">How to Use</div>
+              ${useCases}
+            </div>
+
+            <div class="card-actions">
+              <a href="${resource.url}" target="_blank" rel="noopener" class="btn btn-primary">
+                🔗 Open Resource
+              </a>
+              <button class="btn btn-secondary" onclick="copyLink('${resource.url}')">
+                📋 Copy Link
+              </button>
+            </div>
+
+            <div class="tags">${tags}</div>
+          </div>
+        </article>
+      `;
+    }
+
+    // ============================================
+    // INTERACTIONS
+    // ============================================
+    function handleSearch() {
+      state.searchQuery = document.getElementById('searchInput').value;
+      renderResources();
+    }
+
+    function filterByCategory(category) {
+      state.currentCategory = category;
+      state.showFavoritesOnly = false;
+
+      // Update active nav
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.toggle('active', link.dataset.category === category);
+      });
+
+      // Update favorites tab
+      document.getElementById('favoritesTab').classList.remove('active');
+
+      // Update title
+      const titles = {
+        'all': 'All Resources',
+        'projects': 'Projects',
+        'icons': 'Icons',
+        'fonts': 'Fonts',
+        'images': 'Images',
+        'color': 'Color Tools',
+        'css': 'CSS Frameworks',
+        'design-reads': 'Design Reads',
+        'tools': 'Design Tools'
+      };
+      document.getElementById('mainTitle').textContent = titles[category];
+
+      renderResources();
+      closeSidebar();
+    }
+
+    function filterByTag(tag) {
+      document.getElementById('searchInput').value = tag;
+      state.searchQuery = tag;
+      renderResources();
+    }
+
+    function showFavorites() {
+      state.showFavoritesOnly = true;
+      state.currentCategory = 'all';
+
+      // Update nav
+      document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('active'));
+
+      // Update favorites tab
+      document.getElementById('favoritesTab').classList.add('active');
+
+      // Update title
+      document.getElementById('mainTitle').textContent = 'My Favorites';
+
+      renderResources();
+    }
+
+    function toggleFavorite(id) {
+      const index = state.favorites.indexOf(id);
+      if (index === -1) {
+        state.favorites.push(id);
+        showToast('Added to favorites!');
+      } else {
+        state.favorites.splice(index, 1);
+        showToast('Removed from favorites');
+      }
+
+      localStorage.setItem('designResourceFavorites', JSON.stringify(state.favorites));
+      updateFavoritesCount();
+      renderResources();
+    }
+
+    function updateFavoritesCount() {
+      document.getElementById('favoritesCount').textContent = state.favorites.length;
+    }
+
+    function updateCategoryCounts() {
+      const counts = { all: resources.length };
+      resources.forEach(r => {
+        counts[r.category] = (counts[r.category] || 0) + 1;
+      });
+
+      Object.entries(counts).forEach(([cat, count]) => {
+        const el = document.getElementById(`count-${cat}`);
+        if (el) el.textContent = count;
+      });
+    }
+
+    function copyLink(url) {
+      navigator.clipboard.writeText(url).then(() => {
+        showToast('Link copied to clipboard!');
+      });
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+
+    // Mobile sidebar toggle
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('open');
+    }
+
+    function closeSidebar() {
+      document.getElementById('sidebar').classList.remove('open');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# OS files
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Claude Code project config (local only)
+.claude/
+.local/
