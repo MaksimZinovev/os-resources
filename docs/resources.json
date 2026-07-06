@@ -1,5 +1,41 @@
 [
   {
+    "id": "agency-agents-marketing",
+    "name": "Agency Agents — Marketing",
+    "category": "agent-skills",
+    "description": "Collection of AI agency agents including marketing specialists. Each agent has personality, processes, and proven deliverables.",
+    "url": "https://github.com/msitarzewski/agency-agents/tree/main/marketing",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Type": "Agent collection",
+      "Format": "GitHub repo",
+      "Focus": "Marketing agents",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Marketing Tasks",
+        "desc": "Deploy specialized marketing agents for campaigns, copy, and research."
+      },
+      {
+        "title": "Agent Templates",
+        "desc": "Use the structure as a template for building domain-specific agents."
+      }
+    ],
+    "tags": [
+      "ai",
+      "agent",
+      "skill",
+      "marketing",
+      "repo"
+    ]
+  },
+  {
     "id": "auto-cm-director",
     "name": "auto_CM_director",
     "category": "agent-skills",
@@ -249,6 +285,43 @@
     ]
   },
   {
+    "id": "value-realization",
+    "name": "Value Realization",
+    "category": "agent-skills",
+    "description": "Agent skill for analyzing whether end users will discover clear value in product ideas. Useful for value-clarity review passes on copy and positioning.",
+    "url": "https://github.com/Done-0/value-realization",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Type": "Agent skill",
+      "Format": "GitHub repo",
+      "Focus": "Value analysis",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Copy Review",
+        "desc": "Run a value-clarity pass over landing-page copy and messaging."
+      },
+      {
+        "title": "Idea Validation",
+        "desc": "Check if a feature or product concept clearly communicates user value."
+      }
+    ],
+    "tags": [
+      "ai",
+      "agent",
+      "skill",
+      "value",
+      "marketing",
+      "repo"
+    ]
+  },
+  {
     "id": "video-prompting-skill",
     "name": "video-prompting-skill",
     "category": "agent-skills",
@@ -376,6 +449,39 @@
       "book",
       "ux",
       "fundamentals"
+    ]
+  },
+  {
+    "id": "marvel-for-designers",
+    "name": "Marvel for Designers",
+    "category": "design-reads",
+    "description": "Hack Design lesson on Marvel App noted as an example of helpful, descriptive product overview. Good reference for writing product-overview copy.",
+    "url": "https://www.hackdesign.org/toolkit/marvel-app/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Type": "Design lesson",
+      "Source": "Hack Design",
+      "Best For": "Product-overview copy",
+      "Price": "Free"
+    },
+    "useCases": [
+      {
+        "title": "Overview Copy",
+        "desc": "Model clear, benefit-led product descriptions."
+      },
+      {
+        "title": "Educational Reference",
+        "desc": "Use as a teaching example for concise product writing."
+      }
+    ],
+    "tags": [
+      "guide",
+      "overview",
+      "copywriting",
+      "product-writing"
     ]
   },
   {
@@ -644,6 +750,143 @@
     ]
   },
   {
+    "id": "colomin",
+    "name": "Colomin",
+    "category": "inspiration",
+    "description": "Native CSV editor landing page bookmarked for its layout and section rhythm. Useful reference for structuring a product landing page.",
+    "url": "https://colomin.app/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Landing page",
+      "Product": "Native CSV editor",
+      "Best For": "Section rhythm",
+      "Price": "Free to view"
+    },
+    "useCases": [
+      {
+        "title": "Section Rhythm",
+        "desc": "Study how feature sections flow from hero to social proof to CTA."
+      },
+      {
+        "title": "Design Reference",
+        "desc": "Borrow spacing and visual hierarchy for a utility app landing."
+      }
+    ],
+    "tags": [
+      "landing",
+      "inspiration",
+      "design",
+      "saas"
+    ]
+  },
+  {
+    "id": "kaneo",
+    "name": "Kaneo",
+    "category": "inspiration",
+    "description": "SaaS landing page with a founder-story section explaining why the product exists. Template reference for a \"Why we built this\" block.",
+    "url": "https://kaneo.app/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Landing page",
+      "Feature": "Founder story section",
+      "Best For": "Story-driven copy",
+      "Price": "Free to view"
+    },
+    "useCases": [
+      {
+        "title": "Founder Story Block",
+        "desc": "Model a \"Why this exists\" section for a product landing page."
+      },
+      {
+        "title": "Emotional Positioning",
+        "desc": "See how founder narrative can differentiate a crowded category."
+      }
+    ],
+    "tags": [
+      "landing",
+      "inspiration",
+      "story",
+      "copywriting",
+      "founder"
+    ]
+  },
+  {
+    "id": "nyx",
+    "name": "Nyx",
+    "category": "inspiration",
+    "description": "Minimal developer-tool landing page with a single-line hero. Demonstrates how little copy a hero needs when the value is sharp.",
+    "url": "https://getnyx.dev/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Landing page",
+      "Style": "Single-line hero",
+      "Best For": "Minimal copy",
+      "Price": "Free to view"
+    },
+    "useCases": [
+      {
+        "title": "Minimal Hero Study",
+        "desc": "See how a one-line hero and clear CTA can carry a developer tool."
+      },
+      {
+        "title": "Reduce Copy",
+        "desc": "Use as a benchmark for trimming unnecessary landing-page text."
+      }
+    ],
+    "tags": [
+      "landing",
+      "inspiration",
+      "developer-tools",
+      "minimal"
+    ]
+  },
+  {
+    "id": "openknowledge-skills-docs",
+    "name": "OpenKnowledge Skills Docs",
+    "category": "inspiration",
+    "description": "Documentation page showcasing a visual card pattern for describing product features and agent skills.",
+    "url": "https://openknowledge.ai/docs/features/skills",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Type": "Docs reference",
+      "Pattern": "Visual feature cards",
+      "Best For": "Docs layout",
+      "Price": "Free"
+    },
+    "useCases": [
+      {
+        "title": "Card Layout Reference",
+        "desc": "Borrow the card pattern for feature highlights or marketplace listings."
+      },
+      {
+        "title": "Docs Design",
+        "desc": "Use as a model for readable, visually structured documentation."
+      }
+    ],
+    "tags": [
+      "docs",
+      "cards",
+      "example",
+      "inspiration",
+      "landing"
+    ]
+  },
+  {
     "id": "rendley",
     "name": "Rendley",
     "category": "inspiration",
@@ -677,6 +920,75 @@
       "landing",
       "marketing",
       "video"
+    ]
+  },
+  {
+    "id": "shippie",
+    "name": "Shippie",
+    "category": "inspiration",
+    "description": "Crisp single-audience SaaS landing page for an AI code reviewer. Bookmarked as a reference for clear, single-audience hero copy and layout.",
+    "url": "https://shippie.dev/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Landing page",
+      "Audience": "AI code review users",
+      "Best For": "Hero copy reference",
+      "Price": "Free to view"
+    },
+    "useCases": [
+      {
+        "title": "Hero Copy Reference",
+        "desc": "Study how a single-audience product frames its value above the fold."
+      },
+      {
+        "title": "Landing Layout",
+        "desc": "Borrow the pacing and section rhythm for a simple SaaS landing."
+      }
+    ],
+    "tags": [
+      "landing",
+      "inspiration",
+      "copywriting",
+      "saas"
+    ]
+  },
+  {
+    "id": "vigolium",
+    "name": "Vigolium",
+    "category": "inspiration",
+    "description": "Niche-audience landing page with a distinctive ASCII visual style. Reference for bold visual identity and unconventional branding.",
+    "url": "https://www.vigolium.com/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Landing page",
+      "Style": "ASCII visual identity",
+      "Best For": "Bold branding",
+      "Price": "Free to view"
+    },
+    "useCases": [
+      {
+        "title": "Visual Identity",
+        "desc": "Explore how ASCII art can become a memorable brand motif."
+      },
+      {
+        "title": "Niche Positioning",
+        "desc": "Study landing-page tone for a narrow, technical audience."
+      }
+    ],
+    "tags": [
+      "landing",
+      "inspiration",
+      "design",
+      "ascii",
+      "branding"
     ]
   },
   {
@@ -849,6 +1161,42 @@
     ]
   },
   {
+    "id": "gatheros",
+    "name": "GatherOS",
+    "category": "tools",
+    "description": "Mac app for gathering and organizing design inspiration. Useful for building mood boards and collecting visual direction for projects.",
+    "url": "https://www.gatheros.co/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Mac app",
+      "Purpose": "Design inspiration gathering",
+      "Platform": "macOS",
+      "Price": "Free tier + paid"
+    },
+    "useCases": [
+      {
+        "title": "Mood Boards",
+        "desc": "Collect screenshots and visuals into an organized inspiration library."
+      },
+      {
+        "title": "Visual Direction",
+        "desc": "Reference saved inspiration when defining a project look and feel."
+      }
+    ],
+    "tags": [
+      "design",
+      "inspiration",
+      "moodboard",
+      "mac",
+      "landing",
+      "inspiration"
+    ]
+  },
+  {
     "id": "polotno-studio",
     "name": "Polotno Studio",
     "category": "tools",
@@ -989,6 +1337,42 @@
     ]
   },
   {
+    "id": "unicorn-studio",
+    "name": "Unicorn Studio",
+    "category": "tools",
+    "description": "No-code WebGL tool for creating polished, animated product visuals and hero effects without writing shader code.",
+    "url": "https://www.unicorn.studio/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "No-code WebGL tool",
+      "Best For": "Animated hero visuals",
+      "Platform": "Web",
+      "Price": "Free tier + paid"
+    },
+    "useCases": [
+      {
+        "title": "Hero Effects",
+        "desc": "Add polished WebGL motion to a landing page hero section."
+      },
+      {
+        "title": "Product Visuals",
+        "desc": "Create animated background effects and transitions for marketing pages."
+      }
+    ],
+    "tags": [
+      "design",
+      "video",
+      "webgl",
+      "animation",
+      "landing",
+      "inspiration"
+    ]
+  },
+  {
     "id": "recast",
     "name": "Recast",
     "category": "video-tools",
@@ -1021,6 +1405,42 @@
       "demo",
       "repo",
       "open-source"
+    ]
+  },
+  {
+    "id": "screen-now",
+    "name": "Screen Now",
+    "category": "video-tools",
+    "description": "Browser-based screen recorder with polished output. Record product walkthroughs and demo clips directly from the browser.",
+    "url": "https://screen.now/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Screen recorder",
+      "Platform": "Web browser",
+      "Best For": "Product walkthroughs",
+      "Price": "Free tier + paid"
+    },
+    "useCases": [
+      {
+        "title": "Browser Walkthroughs",
+        "desc": "Record demos without installing desktop software."
+      },
+      {
+        "title": "Polished Demos",
+        "desc": "Produce clean output for support docs and marketing clips."
+      }
+    ],
+    "tags": [
+      "video",
+      "recording",
+      "demo",
+      "browser",
+      "landing",
+      "inspiration"
     ]
   }
 ]

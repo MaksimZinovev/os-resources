@@ -13,16 +13,25 @@
     "inspiration"
   ],
   "animation": [
-    "agent-skills"
+    "agent-skills",
+    "tools"
+  ],
+  "ascii": [
+    "inspiration"
   ],
   "book": [
     "design-reads"
   ],
   "branding": [
-    "fonts"
+    "fonts",
+    "inspiration"
   ],
   "browser": [
-    "projects"
+    "projects",
+    "video-tools"
+  ],
+  "cards": [
+    "inspiration"
   ],
   "cdn": [
     "fonts",
@@ -48,7 +57,8 @@
     "color"
   ],
   "copywriting": [
-    "design-reads"
+    "design-reads",
+    "inspiration"
   ],
   "css": [
     "tools"
@@ -59,15 +69,22 @@
   ],
   "design": [
     "design-reads",
+    "inspiration",
     "tools"
   ],
   "design-system": [
     "projects",
     "tools"
   ],
+  "developer-tools": [
+    "inspiration"
+  ],
   "devops": [
     "inspiration",
     "projects"
+  ],
+  "docs": [
+    "inspiration"
   ],
   "editing": [
     "inspiration"
@@ -79,8 +96,14 @@
   "enterprise": [
     "projects"
   ],
+  "example": [
+    "inspiration"
+  ],
   "firefox": [
     "projects"
+  ],
+  "founder": [
+    "inspiration"
   ],
   "free": [
     "images"
@@ -100,19 +123,27 @@
   "grid": [
     "css"
   ],
+  "guide": [
+    "design-reads"
+  ],
   "high-resolution": [
     "images"
   ],
   "inspiration": [
     "inspiration",
-    "tools"
+    "tools",
+    "video-tools"
   ],
   "landing": [
     "inspiration",
-    "tools"
+    "tools",
+    "video-tools"
   ],
   "launch": [
     "agent-skills"
+  ],
+  "mac": [
+    "tools"
   ],
   "marketing": [
     "agent-skills",
@@ -120,13 +151,17 @@
     "tools"
   ],
   "minimal": [
-    "icons"
+    "icons",
+    "inspiration"
   ],
   "mockup": [
     "tools"
   ],
   "modern": [
     "icons"
+  ],
+  "moodboard": [
+    "tools"
   ],
   "nextjs": [
     "agent-skills"
@@ -141,6 +176,9 @@
     "tools",
     "video-tools"
   ],
+  "overview": [
+    "design-reads"
+  ],
   "photos": [
     "images"
   ],
@@ -151,6 +189,9 @@
   ],
   "print": [
     "fonts"
+  ],
+  "product-writing": [
+    "design-reads"
   ],
   "prototyping": [
     "tools"
@@ -184,6 +225,9 @@
   "stock": [
     "images"
   ],
+  "story": [
+    "inspiration"
+  ],
   "stroke": [
     "icons"
   ],
@@ -206,6 +250,9 @@
     "design-reads",
     "projects"
   ],
+  "value": [
+    "agent-skills"
+  ],
   "video": [
     "agent-skills",
     "inspiration",
@@ -224,5 +271,8 @@
   "webfont": [
     "fonts",
     "icons"
+  ],
+  "webgl": [
+    "tools"
   ]
 }
