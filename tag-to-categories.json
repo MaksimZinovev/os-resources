@@ -5,8 +5,15 @@
   "accessibility": [
     "color"
   ],
+  "agent": [
+    "agent-skills"
+  ],
   "ai": [
+    "agent-skills",
     "inspiration"
+  ],
+  "animation": [
+    "agent-skills"
   ],
   "book": [
     "design-reads"
@@ -34,6 +41,7 @@
     "projects"
   ],
   "components": [
+    "agent-skills",
     "css"
   ],
   "contrast": [
@@ -45,8 +53,13 @@
   "css": [
     "tools"
   ],
+  "demo": [
+    "tools",
+    "video-tools"
+  ],
   "design": [
-    "design-reads"
+    "design-reads",
+    "tools"
   ],
   "design-system": [
     "projects",
@@ -58,6 +71,10 @@
   ],
   "editing": [
     "inspiration"
+  ],
+  "editor": [
+    "agent-skills",
+    "tools"
   ],
   "enterprise": [
     "projects"
@@ -94,7 +111,11 @@
     "inspiration",
     "tools"
   ],
+  "launch": [
+    "agent-skills"
+  ],
   "marketing": [
+    "agent-skills",
     "inspiration",
     "tools"
   ],
@@ -107,8 +128,18 @@
   "modern": [
     "icons"
   ],
+  "nextjs": [
+    "agent-skills"
+  ],
   "ofl": [
     "fonts"
+  ],
+  "onboarding": [
+    "tools"
+  ],
+  "open-source": [
+    "tools",
+    "video-tools"
   ],
   "photos": [
     "images"
@@ -127,6 +158,17 @@
   "psychology": [
     "design-reads"
   ],
+  "recording": [
+    "tools",
+    "video-tools"
+  ],
+  "remotion": [
+    "agent-skills"
+  ],
+  "repo": [
+    "agent-skills",
+    "video-tools"
+  ],
   "responsive": [
     "css"
   ],
@@ -135,6 +177,9 @@
   ],
   "screenshot": [
     "tools"
+  ],
+  "skill": [
+    "agent-skills"
   ],
   "stock": [
     "images"
@@ -162,11 +207,16 @@
     "projects"
   ],
   "video": [
+    "agent-skills",
     "inspiration",
-    "tools"
+    "tools",
+    "video-tools"
   ],
   "videos": [
     "images"
+  ],
+  "walkthrough": [
+    "tools"
   ],
   "wcag": [
     "color"

@@ -1,0 +1,50 @@
+{
+  "purpose": "Rules for assigning categories, tags, and license badges when migrating resources into os-resources.",
+  "categories": {
+    "agent-skills": "GitHub repos that give AI agents skills, pipelines, or frameworks (especially video generation).",
+    "design-reads": "Guides, books, articles, or psychology resources about UX/product design decisions.",
+    "design-tools": "Browser or desktop tools for creating mockups, images, interactive demos, or design assets.",
+    "inspiration": "Commercial SaaS landing pages or marketing tools used mainly as copy/visual reference.",
+    "projects": "Established open-source projects with public design systems or UX teams.",
+    "video-tools": "Screen recorders, local video polishers, and standalone video capture utilities (not agent frameworks)."
+  },
+  "tag_rules": {
+    "format": "lowercase, kebab-case, no spaces",
+    "core_tags": ["ai", "agent", "video", "design", "repo", "skill", "mockup", "demo", "recording"],
+    "inspiration_tags": {
+      "when": "Resource is a landing page, SaaS tool, or visual asset used for go-to-market inspiration.",
+      "examples": ["Blacksmith", "Rendley", "Shots.so", "Rotato", "Polotno Studio", "Supademo", "Cap"],
+      "apply": ["landing", "inspiration"]
+    },
+    "exclude_inspiration_tags": {
+      "when": "Resource is a raw agent skill / GitHub repo with no landing-page purpose.",
+      "examples": ["lanshu-awesome-ai-video-kit", "OpenMontage", "video-prompting-skill", "auto_CM_director"],
+      "reason": "These are building blocks, not inspiration references."
+    }
+  },
+  "license_badge_rules": {
+    "oss": "Use for GitHub repos or projects with an open-source license (MIT, Apache, etc.).",
+    "free": "Use when a free tier exists, even for commercial SaaS.",
+    "mit": "Only when the repo explicitly states MIT License.",
+    "commercial": "Use for paid SaaS products with pricing pages.",
+    "example_mappings": {
+      "Blacksmith": ["free", "commercial"],
+      "Cap": ["free", "oss", "commercial"],
+      "Remocn": ["oss", "mit", "free"],
+      "Recast": ["oss", "free"]
+    }
+  },
+  "card_field_guidelines": {
+    "name": "3-5 words max; use repo name or brand name.",
+    "description": "20-40 words explaining what it is and why it matters.",
+    "specs": "3-4 items: Type, Format, Best For, Platform, Price, or License.",
+    "useCases": "2-3 subsections with a 10-20 word description each.",
+    "tags": "3-7 tags; include theme tags plus landing/inspiration only when appropriate."
+  },
+  "workflow": {
+    "migrate": "Copy resource into resources.json; keep original in automatify index.html.",
+    "sort": "Sort resources.json by category alphabetically, then by name.",
+    "regenerate": "Run script to update tag-to-categories.json from resources.json.",
+    "new_category": "If a resource does not fit existing categories, add a new sidebar nav item, categoryLabels, and titles entry in index-fetch.html."
+  }
+}

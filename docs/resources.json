@@ -1,264 +1,286 @@
 [
   {
-    "id": "mozilla",
-    "name": "Mozilla Design",
-    "category": "projects",
-    "description": "Makers of Firefox browser with dedicated UX blog showcasing open source design principles and community-driven development.",
-    "url": "https://blog.mozilla.org/ux/",
+    "id": "auto-cm-director",
+    "name": "auto_CM_director",
+    "category": "agent-skills",
+    "description": "Agentic video generation framework. A hybrid engine that lets AI agents autonomously direct and render high-quality promotional videos for software projects.",
+    "url": "https://github.com/naki0227/auto_CM_director",
     "screenshot": "",
     "licenses": [
       "oss",
       "free"
     ],
     "specs": {
-      "Platform": "Web",
-      "Focus": "Browser UX",
-      "Community": "Active"
+      "Type": "Agentic video framework",
+      "Format": "GitHub repo",
+      "Focus": "Promo videos for software",
+      "License": "Open Source"
     },
     "useCases": [
       {
-        "title": "Learn UX Patterns",
-        "desc": "Study real-world browser UX decisions and design system approaches."
+        "title": "Auto-Direct Promos",
+        "desc": "Let an agent plan, shoot, and render a launch video from a project brief."
       },
       {
-        "title": "Open Source Contribution",
-        "desc": "Contribute to Firefox design through their open design process."
+        "title": "Video Pipeline Hook",
+        "desc": "Plug the framework into a larger AI video production workflow."
       }
     ],
     "tags": [
-      "ux",
-      "browser",
-      "community",
-      "firefox"
+      "ai",
+      "video",
+      "agent",
+      "skill",
+      "repo"
     ]
   },
   {
-    "id": "gitlab",
-    "name": "GitLab Design",
-    "category": "projects",
-    "description": "DevOps platform with comprehensive UX team, design system documentation, and open design collaboration process.",
-    "url": "https://design.gitlab.com/",
+    "id": "lanshu-awesome-ai-video-kit",
+    "name": "lanshu-awesome-ai-video-kit",
+    "category": "agent-skills",
+    "description": "A toolkit built from enterprise AI video projects. Includes 411 prompts, 15 models, 7 Claude Skills, and 14 methodology articles for producing business video with agents.",
+    "url": "https://github.com/cclank/lanshu-awesome-ai-video-kit",
     "screenshot": "",
     "licenses": [
       "oss",
-      "mit"
+      "free"
     ],
     "specs": {
-      "Platform": "Web",
-      "Focus": "DevOps UX",
+      "Type": "AI video toolkit",
+      "Format": "GitHub repo",
+      "Contents": "411 prompts, 15 models, 7 Claude Skills",
       "License": "MIT"
     },
     "useCases": [
       {
-        "title": "Design System Reference",
-        "desc": "Learn from their comprehensive Pajamas design system documentation."
+        "title": "Borrow Prompts",
+        "desc": "Reuse battle-tested prompts and model configs for agentic video workflows."
       },
       {
-        "title": "Research Repository",
-        "desc": "Access their UX research and usability studies for insights."
+        "title": "Adopt Claude Skills",
+        "desc": "Integrate the included Claude Skills into a video production pipeline."
       }
     ],
     "tags": [
-      "devops",
-      "design-system",
-      "enterprise",
-      "git"
+      "ai",
+      "video",
+      "agent",
+      "skill",
+      "repo"
     ]
   },
   {
-    "id": "fontawesome",
-    "name": "FontAwesome",
-    "category": "icons",
-    "description": "The iconic font and CSS toolkit with thousands of vector icons. Industry standard for web iconography with CDN support.",
-    "url": "https://fontawesome.com/",
+    "id": "launchpad",
+    "name": "Launchpad",
+    "category": "agent-skills",
+    "description": "Monorepo for building product launch videos with Remotion, Next.js, and Tailwind. Scaffolding for programmatic, code-driven launch videos.",
+    "url": "https://github.com/trycua/launchpad",
     "screenshot": "",
     "licenses": [
-      "free",
-      "cc"
-    ],
-    "specs": {
-      "Price": "Free tier available",
-      "Icons": "10,000+",
-      "Formats": "SVG, Webfont"
-    },
-    "useCases": [
-      {
-        "title": "Quick Icon Implementation",
-        "desc": "Drop in via CDN and use immediately in any web project."
-      },
-      {
-        "title": "UI Consistency",
-        "desc": "Maintain visual consistency across applications with one icon library."
-      }
-    ],
-    "tags": [
-      "svg",
-      "webfont",
-      "cdn",
-      "popular"
-    ]
-  },
-  {
-    "id": "tabler-icons",
-    "name": "Tabler Icons",
-    "category": "icons",
-    "description": "Open source SVG icons in a visually consistent pixel-perfect style. MIT licensed with 5,000+ icons.",
-    "url": "https://tabler.io/icons",
-    "screenshot": "",
-    "licenses": [
+      "oss",
       "mit",
       "free"
     ],
     "specs": {
-      "Price": "Free",
-      "Icons": "5,000+",
+      "Type": "Launch video scaffold",
+      "Format": "GitHub repo",
+      "Stack": "Remotion, Next.js, Tailwind",
       "License": "MIT"
     },
     "useCases": [
       {
-        "title": "Clean UI Design",
-        "desc": "Use consistent stroke-based icons for modern interface design."
+        "title": "Launch Video Scaffolding",
+        "desc": "Fork and adapt the codebase to generate a product launch video."
       },
       {
-        "title": "Custom Styling",
-        "desc": "Easily customize colors and sizes with pure SVG code."
+        "title": "Programmatic Motion",
+        "desc": "Combine code, components, and data to produce repeatable video assets."
       }
     ],
     "tags": [
-      "svg",
-      "minimal",
-      "modern",
-      "stroke"
+      "video",
+      "launch",
+      "remotion",
+      "nextjs",
+      "repo"
     ]
   },
   {
-    "id": "google-fonts",
-    "name": "Google Fonts",
-    "category": "fonts",
-    "description": "Free web fonts library with 1,500+ open source fonts. Easy integration with Google CDN and font pairing suggestions.",
-    "url": "https://fonts.google.com/",
+    "id": "marketingskills",
+    "name": "Marketing Skills",
+    "category": "agent-skills",
+    "description": "Marketing skills for Claude Code and AI agents. Covers CRO, copywriting, SEO, analytics, and growth engineering workflows.",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Type": "Agent skills",
+      "Format": "GitHub repo",
+      "Covers": "CRO, copywriting, SEO, analytics",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Agent-Powered Marketing",
+        "desc": "Give Claude Code reusable skills for audits, copy, and growth tasks."
+      },
+      {
+        "title": "Skill Library",
+        "desc": "Import specific marketing skills into an agent workflow as needed."
+      }
+    ],
+    "tags": [
+      "ai",
+      "agent",
+      "skill",
+      "marketing",
+      "repo"
+    ]
+  },
+  {
+    "id": "openmontage",
+    "name": "OpenMontage",
+    "category": "agent-skills",
+    "description": "Open-source agentic video production system with 12 pipelines, 52 tools, and 500+ agent skills. Designed to turn an AI coding assistant into a video studio.",
+    "url": "https://github.com/calesthio/OpenMontage",
     "screenshot": "",
     "licenses": [
       "oss",
       "free"
     ],
     "specs": {
-      "Price": "Free",
-      "Fonts": "1,500+",
-      "Delivery": "CDN"
+      "Type": "Agentic video system",
+      "Format": "GitHub repo",
+      "Scale": "12 pipelines, 52 tools, 500+ skills",
+      "License": "Open Source"
     },
     "useCases": [
       {
-        "title": "Web Typography",
-        "desc": "Add beautiful typography to any website with one line of code."
+        "title": "Build Video Pipelines",
+        "desc": "Use prebuilt pipelines to automate scripting, editing, and rendering."
       },
       {
-        "title": "Font Pairing",
-        "desc": "Use built-in suggestions for harmonious font combinations."
+        "title": "Extend with Skills",
+        "desc": "Add custom agent skills for project-specific video tasks."
       }
     ],
     "tags": [
-      "webfont",
-      "cdn",
-      "typography",
-      "popular"
+      "ai",
+      "video",
+      "agent",
+      "skill",
+      "repo"
     ]
   },
   {
-    "id": "league-of-movable-type",
-    "name": "League of Movable Type",
-    "category": "fonts",
-    "description": "Pioneer open source font foundry offering high-quality typefaces for digital and print design projects.",
-    "url": "https://www.theleagueofmoveabletype.com/",
+    "id": "remocn",
+    "name": "Remocn",
+    "category": "agent-skills",
+    "description": "Production-ready animations, transitions, backgrounds, and scenes for Remotion. Reusable components for building programmatic videos.",
+    "url": "https://github.com/Remocn/remocn",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Type": "Remotion components",
+      "Format": "GitHub repo",
+      "Focus": "Animations, transitions, scenes",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Assemble Videos",
+        "desc": "Drop prebuilt Remotion scenes and transitions into a programmatic video project."
+      },
+      {
+        "title": "Maintain Visual Consistency",
+        "desc": "Reuse the same motion design language across multiple videos."
+      }
+    ],
+    "tags": [
+      "video",
+      "animation",
+      "remotion",
+      "components",
+      "repo"
+    ]
+  },
+  {
+    "id": "remocn-studio",
+    "name": "Remocn Studio",
+    "category": "agent-skills",
+    "description": "In-browser video editor that assembles videos from Remocn components. Drag components onto a typed timeline, configure them, and render MP4s server-side.",
+    "url": "https://github.com/Remocn/remocn-studio",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Type": "Video editor",
+      "Format": "GitHub repo",
+      "Focus": "Browser-based timeline assembly",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Visual Video Assembly",
+        "desc": "Build videos by dragging components onto a timeline instead of writing code."
+      },
+      {
+        "title": "Browser Rendering",
+        "desc": "Preview edits in the browser and render MP4s on the server."
+      }
+    ],
+    "tags": [
+      "video",
+      "editor",
+      "remotion",
+      "components",
+      "repo"
+    ]
+  },
+  {
+    "id": "video-prompting-skill",
+    "name": "video-prompting-skill",
+    "category": "agent-skills",
+    "description": "AI Agent Skill for prompting video models. Provides structured prompting patterns and examples tuned for generative video models.",
+    "url": "https://github.com/Square-Zero-Labs/video-prompting-skill",
     "screenshot": "",
     "licenses": [
       "oss",
       "free"
     ],
     "specs": {
-      "Price": "Free",
-      "Focus": "Quality Fonts",
-      "License": "OFL"
+      "Type": "Agent skill",
+      "Format": "GitHub repo",
+      "Focus": "Video model prompting",
+      "License": "Open Source"
     },
     "useCases": [
       {
-        "title": "Premium Typography",
-        "desc": "Access professionally designed fonts without licensing costs."
+        "title": "Improve Video Prompts",
+        "desc": "Apply structured prompt patterns to get better outputs from video models."
       },
       {
-        "title": "Brand Identity",
-        "desc": "Build unique brand identity with distinctive open source typefaces."
+        "title": "Reuse in Agents",
+        "desc": "Drop the skill into an AI coding agent for consistent video generation."
       }
     ],
     "tags": [
-      "typography",
-      "branding",
-      "print",
-      "ofl"
-    ]
-  },
-  {
-    "id": "unsplash",
-    "name": "Unsplash",
-    "category": "images",
-    "description": "High-resolution photos from creators worldwide. Free to use for any purpose without attribution required.",
-    "url": "https://unsplash.com/",
-    "screenshot": "",
-    "licenses": [
-      "free"
-    ],
-    "specs": {
-      "Price": "Free",
-      "Media": "Photos",
-      "License": "Unsplash License"
-    },
-    "useCases": [
-      {
-        "title": "Marketing Materials",
-        "desc": "Source high-quality images for presentations, ads, and social media."
-      },
-      {
-        "title": "Web Design",
-        "desc": "Find beautiful hero images and background photos instantly."
-      }
-    ],
-    "tags": [
-      "photos",
-      "stock",
-      "free",
-      "high-resolution"
-    ]
-  },
-  {
-    "id": "pexels",
-    "name": "Pexels",
-    "category": "images",
-    "description": "Free stock photos and videos shared by talented creators. Licensed under Pexels license for commercial use.",
-    "url": "https://www.pexels.com/",
-    "screenshot": "",
-    "licenses": [
-      "free"
-    ],
-    "specs": {
-      "Price": "Free",
-      "Media": "Photos & Videos",
-      "License": "Pexels License"
-    },
-    "useCases": [
-      {
-        "title": "Video Content",
-        "desc": "Access free stock video footage for marketing and presentations."
-      },
-      {
-        "title": "Commercial Projects",
-        "desc": "Use freely in client work without attribution requirements."
-      }
-    ],
-    "tags": [
-      "photos",
-      "videos",
-      "stock",
-      "commercial"
+      "ai",
+      "video",
+      "agent",
+      "skill",
+      "repo"
     ]
   },
   {
@@ -357,35 +379,232 @@
     ]
   },
   {
-    "id": "figma",
-    "name": "Figma",
-    "category": "tools",
-    "description": "Collaborative interface design tool with real-time editing. Industry standard for UI/UX design with prototyping capabilities.",
-    "url": "https://www.figma.com/",
+    "id": "product-design-psychology",
+    "name": "Product Design Psychology",
+    "category": "design-reads",
+    "description": "A practical guide to the psychology behind landing UX and product design decisions. Covers behavioral patterns, cognitive load, and how copy shapes user choices.",
+    "url": "https://productdesignpsychology.com/",
     "screenshot": "",
     "licenses": [
       "free"
     ],
     "specs": {
-      "Price": "Free tier available",
-      "Platform": "Web, Desktop",
-      "Collaboration": "Real-time"
+      "Type": "Design guide",
+      "Focus": "Landing UX & product decisions",
+      "Format": "Web articles",
+      "Price": "Free"
     },
     "useCases": [
       {
-        "title": "UI Design",
-        "desc": "Create pixel-perfect interfaces with powerful vector tools."
+        "title": "Guide UX/Copy Decisions",
+        "desc": "Reference principles when choosing layout, messaging, and interaction patterns for landing pages."
       },
       {
-        "title": "Design Systems",
-        "desc": "Build and maintain component libraries for team consistency."
+        "title": "Improve Conversion",
+        "desc": "Apply behavioral insights to make calls-to-action and flows clearer."
       }
     ],
     "tags": [
-      "ui",
-      "prototyping",
-      "collaboration",
-      "design-system"
+      "ux",
+      "design",
+      "copywriting",
+      "psychology"
+    ]
+  },
+  {
+    "id": "google-fonts",
+    "name": "Google Fonts",
+    "category": "fonts",
+    "description": "Free web fonts library with 1,500+ open source fonts. Easy integration with Google CDN and font pairing suggestions.",
+    "url": "https://fonts.google.com/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Fonts": "1,500+",
+      "Delivery": "CDN"
+    },
+    "useCases": [
+      {
+        "title": "Web Typography",
+        "desc": "Add beautiful typography to any website with one line of code."
+      },
+      {
+        "title": "Font Pairing",
+        "desc": "Use built-in suggestions for harmonious font combinations."
+      }
+    ],
+    "tags": [
+      "webfont",
+      "cdn",
+      "typography",
+      "popular"
+    ]
+  },
+  {
+    "id": "league-of-movable-type",
+    "name": "League of Movable Type",
+    "category": "fonts",
+    "description": "Pioneer open source font foundry offering high-quality typefaces for digital and print design projects.",
+    "url": "https://www.theleagueofmoveabletype.com/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Focus": "Quality Fonts",
+      "License": "OFL"
+    },
+    "useCases": [
+      {
+        "title": "Premium Typography",
+        "desc": "Access professionally designed fonts without licensing costs."
+      },
+      {
+        "title": "Brand Identity",
+        "desc": "Build unique brand identity with distinctive open source typefaces."
+      }
+    ],
+    "tags": [
+      "typography",
+      "branding",
+      "print",
+      "ofl"
+    ]
+  },
+  {
+    "id": "fontawesome",
+    "name": "FontAwesome",
+    "category": "icons",
+    "description": "The iconic font and CSS toolkit with thousands of vector icons. Industry standard for web iconography with CDN support.",
+    "url": "https://fontawesome.com/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "cc"
+    ],
+    "specs": {
+      "Price": "Free tier available",
+      "Icons": "10,000+",
+      "Formats": "SVG, Webfont"
+    },
+    "useCases": [
+      {
+        "title": "Quick Icon Implementation",
+        "desc": "Drop in via CDN and use immediately in any web project."
+      },
+      {
+        "title": "UI Consistency",
+        "desc": "Maintain visual consistency across applications with one icon library."
+      }
+    ],
+    "tags": [
+      "svg",
+      "webfont",
+      "cdn",
+      "popular"
+    ]
+  },
+  {
+    "id": "tabler-icons",
+    "name": "Tabler Icons",
+    "category": "icons",
+    "description": "Open source SVG icons in a visually consistent pixel-perfect style. MIT licensed with 5,000+ icons.",
+    "url": "https://tabler.io/icons",
+    "screenshot": "",
+    "licenses": [
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Icons": "5,000+",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Clean UI Design",
+        "desc": "Use consistent stroke-based icons for modern interface design."
+      },
+      {
+        "title": "Custom Styling",
+        "desc": "Easily customize colors and sizes with pure SVG code."
+      }
+    ],
+    "tags": [
+      "svg",
+      "minimal",
+      "modern",
+      "stroke"
+    ]
+  },
+  {
+    "id": "pexels",
+    "name": "Pexels",
+    "category": "images",
+    "description": "Free stock photos and videos shared by talented creators. Licensed under Pexels license for commercial use.",
+    "url": "https://www.pexels.com/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Media": "Photos & Videos",
+      "License": "Pexels License"
+    },
+    "useCases": [
+      {
+        "title": "Video Content",
+        "desc": "Access free stock video footage for marketing and presentations."
+      },
+      {
+        "title": "Commercial Projects",
+        "desc": "Use freely in client work without attribution requirements."
+      }
+    ],
+    "tags": [
+      "photos",
+      "videos",
+      "stock",
+      "commercial"
+    ]
+  },
+  {
+    "id": "unsplash",
+    "name": "Unsplash",
+    "category": "images",
+    "description": "High-resolution photos from creators worldwide. Free to use for any purpose without attribution required.",
+    "url": "https://unsplash.com/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Media": "Photos",
+      "License": "Unsplash License"
+    },
+    "useCases": [
+      {
+        "title": "Marketing Materials",
+        "desc": "Source high-quality images for presentations, ads, and social media."
+      },
+      {
+        "title": "Web Design",
+        "desc": "Find beautiful hero images and background photos instantly."
+      }
+    ],
+    "tags": [
+      "photos",
+      "stock",
+      "free",
+      "high-resolution"
     ]
   },
   {
@@ -461,71 +680,207 @@
     ]
   },
   {
-    "id": "product-design-psychology",
-    "name": "Product Design Psychology",
-    "category": "design-reads",
-    "description": "A practical guide to the psychology behind landing UX and product design decisions. Covers behavioral patterns, cognitive load, and how copy shapes user choices.",
-    "url": "https://productdesignpsychology.com/",
+    "id": "gitlab",
+    "name": "GitLab Design",
+    "category": "projects",
+    "description": "DevOps platform with comprehensive UX team, design system documentation, and open design collaboration process.",
+    "url": "https://design.gitlab.com/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "mit"
+    ],
+    "specs": {
+      "Platform": "Web",
+      "Focus": "DevOps UX",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Design System Reference",
+        "desc": "Learn from their comprehensive Pajamas design system documentation."
+      },
+      {
+        "title": "Research Repository",
+        "desc": "Access their UX research and usability studies for insights."
+      }
+    ],
+    "tags": [
+      "devops",
+      "design-system",
+      "enterprise",
+      "git"
+    ]
+  },
+  {
+    "id": "mozilla",
+    "name": "Mozilla Design",
+    "category": "projects",
+    "description": "Makers of Firefox browser with dedicated UX blog showcasing open source design principles and community-driven development.",
+    "url": "https://blog.mozilla.org/ux/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "free"
+    ],
+    "specs": {
+      "Platform": "Web",
+      "Focus": "Browser UX",
+      "Community": "Active"
+    },
+    "useCases": [
+      {
+        "title": "Learn UX Patterns",
+        "desc": "Study real-world browser UX decisions and design system approaches."
+      },
+      {
+        "title": "Open Source Contribution",
+        "desc": "Contribute to Firefox design through their open design process."
+      }
+    ],
+    "tags": [
+      "ux",
+      "browser",
+      "community",
+      "firefox"
+    ]
+  },
+  {
+    "id": "3d-book-css-generator",
+    "name": "3D Book Image CSS Generator",
+    "category": "tools",
+    "description": "Free web generator that turns a flat cover image into an animated 3D book with pure HTML/CSS. Useful for docs, landing pages, and lead magnets.",
+    "url": "https://scastiel.dev/3dbook",
     "screenshot": "",
     "licenses": [
       "free"
     ],
     "specs": {
-      "Type": "Design guide",
-      "Focus": "Landing UX & product decisions",
-      "Format": "Web articles",
+      "Type": "CSS generator",
+      "Best For": "3D book/cover visuals",
+      "Output": "HTML/CSS embed",
       "Price": "Free"
     },
     "useCases": [
       {
-        "title": "Guide UX/Copy Decisions",
-        "desc": "Reference principles when choosing layout, messaging, and interaction patterns for landing pages."
+        "title": "Docs Visuals",
+        "desc": "Generate 3D book mockups for guides, ebooks, or documentation pages."
       },
       {
-        "title": "Improve Conversion",
-        "desc": "Apply behavioral insights to make calls-to-action and flows clearer."
+        "title": "Landing Assets",
+        "desc": "Embed lightweight, animated cover graphics without external images."
       }
     ],
     "tags": [
-      "ux",
-      "design",
-      "copywriting",
-      "psychology"
+      "generator",
+      "css",
+      "3d",
+      "landing",
+      "inspiration"
     ]
   },
   {
-    "id": "shots-so",
-    "name": "Shots.so",
+    "id": "cap",
+    "name": "Cap",
     "category": "tools",
-    "description": "Browser-based mockup tool for framing product screenshots inside realistic devices. Quick way to turn app UI into polished marketing images.",
-    "url": "https://shots.so/",
+    "description": "Open-source screen recorder with beautiful, shareable output. Capture product demos and walkthroughs with cloud or local storage options.",
+    "url": "https://cap.so/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "oss",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Screen recorder",
+      "Best For": "Product demos",
+      "Platform": "macOS, Windows, Web",
+      "Price": "Free + Pro"
+    },
+    "useCases": [
+      {
+        "title": "Record Demo Videos",
+        "desc": "Capture high-quality screen recordings for product explainers."
+      },
+      {
+        "title": "Async Feedback",
+        "desc": "Share recordings with comments, transcripts, and reactions."
+      }
+    ],
+    "tags": [
+      "video",
+      "recording",
+      "demo",
+      "open-source",
+      "landing",
+      "inspiration"
+    ]
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "tools",
+    "description": "Collaborative interface design tool with real-time editing. Industry standard for UI/UX design with prototyping capabilities.",
+    "url": "https://www.figma.com/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Price": "Free tier available",
+      "Platform": "Web, Desktop",
+      "Collaboration": "Real-time"
+    },
+    "useCases": [
+      {
+        "title": "UI Design",
+        "desc": "Create pixel-perfect interfaces with powerful vector tools."
+      },
+      {
+        "title": "Design Systems",
+        "desc": "Build and maintain component libraries for team consistency."
+      }
+    ],
+    "tags": [
+      "ui",
+      "prototyping",
+      "collaboration",
+      "design-system"
+    ]
+  },
+  {
+    "id": "polotno-studio",
+    "name": "Polotno Studio",
+    "category": "tools",
+    "description": "Browser-based graphical design tool for composing product images, social cards, and marketing assets from templates and raw screenshots.",
+    "url": "https://studio.polotno.dev/",
     "screenshot": "",
     "licenses": [
       "free",
       "commercial"
     ],
     "specs": {
-      "Type": "Mockup generator",
-      "Best For": "Device-framed screenshots",
+      "Type": "Graphic design editor",
+      "Best For": "Product images + social cards",
       "Platform": "Web",
       "Price": "Free tier + paid"
     },
     "useCases": [
       {
-        "title": "Create Listing Images",
-        "desc": "Turn raw screenshots into device-framed visuals for product pages and stores."
+        "title": "Compose Product Images",
+        "desc": "Build polished marketing images and listing visuals without desktop software."
       },
       {
         "title": "Social Cards",
-        "desc": "Generate shareable preview images for launches and announcements."
+        "desc": "Create consistent shareable graphics for launches and announcements."
       }
     ],
     "tags": [
-      "mockup",
-      "screenshot",
+      "design",
+      "editor",
+      "marketing",
       "landing",
-      "inspiration",
-      "marketing"
+      "inspiration"
     ]
   },
   {
@@ -564,37 +919,108 @@
     ]
   },
   {
-    "id": "3d-book-css-generator",
-    "name": "3D Book Image CSS Generator",
+    "id": "shots-so",
+    "name": "Shots.so",
     "category": "tools",
-    "description": "Free web generator that turns a flat cover image into an animated 3D book with pure HTML/CSS. Useful for docs, landing pages, and lead magnets.",
-    "url": "https://scastiel.dev/3dbook",
+    "description": "Browser-based mockup tool for framing product screenshots inside realistic devices. Quick way to turn app UI into polished marketing images.",
+    "url": "https://shots.so/",
     "screenshot": "",
     "licenses": [
-      "free"
+      "free",
+      "commercial"
     ],
     "specs": {
-      "Type": "CSS generator",
-      "Best For": "3D book/cover visuals",
-      "Output": "HTML/CSS embed",
-      "Price": "Free"
+      "Type": "Mockup generator",
+      "Best For": "Device-framed screenshots",
+      "Platform": "Web",
+      "Price": "Free tier + paid"
     },
     "useCases": [
       {
-        "title": "Docs Visuals",
-        "desc": "Generate 3D book mockups for guides, ebooks, or documentation pages."
+        "title": "Create Listing Images",
+        "desc": "Turn raw screenshots into device-framed visuals for product pages and stores."
       },
       {
-        "title": "Landing Assets",
-        "desc": "Embed lightweight, animated cover graphics without external images."
+        "title": "Social Cards",
+        "desc": "Generate shareable preview images for launches and announcements."
       }
     ],
     "tags": [
-      "generator",
-      "css",
-      "3d",
+      "mockup",
+      "screenshot",
+      "landing",
+      "inspiration",
+      "marketing"
+    ]
+  },
+  {
+    "id": "supademo",
+    "name": "Supademo",
+    "category": "tools",
+    "description": "Interactive demo creation tool for building guided, clickable walkthroughs of web apps. Useful for onboarding and product tours.",
+    "url": "https://www.supademo.com/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Interactive demo builder",
+      "Best For": "Product walkthroughs",
+      "Platform": "Web",
+      "Price": "Free tier + paid"
+    },
+    "useCases": [
+      {
+        "title": "Build Product Tours",
+        "desc": "Create guided walkthroughs to onboard users through key flows."
+      },
+      {
+        "title": "Share Demos",
+        "desc": "Embed interactive demos on landing pages or in docs."
+      }
+    ],
+    "tags": [
+      "demo",
+      "walkthrough",
+      "onboarding",
       "landing",
       "inspiration"
+    ]
+  },
+  {
+    "id": "recast",
+    "name": "Recast",
+    "category": "video-tools",
+    "description": "Open-source tool to record, polish, and share screen recordings from your own machine. Useful for creating demo videos without sending footage to the cloud.",
+    "url": "https://github.com/kanakkholwal/recast",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "free"
+    ],
+    "specs": {
+      "Type": "Screen recording tool",
+      "Format": "GitHub repo",
+      "Privacy": "Local-first",
+      "License": "Open Source"
+    },
+    "useCases": [
+      {
+        "title": "Local Demo Recording",
+        "desc": "Capture and polish product demos without cloud dependencies."
+      },
+      {
+        "title": "Share Walkthroughs",
+        "desc": "Export shareable recordings for docs, support, or marketing."
+      }
+    ],
+    "tags": [
+      "video",
+      "recording",
+      "demo",
+      "repo",
+      "open-source"
     ]
   }
 ]

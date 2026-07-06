@@ -593,43 +593,25 @@
           <li class="nav-item">
             <a class="nav-link active" data-category="all" onclick="filterByCategory('all')">
               <span>All Resources</span>
-              <span class="count" id="count-all">12</span>
+              <span class="count" id="count-all">24</span>
             </a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" data-category="projects" onclick="filterByCategory('projects')">
-              <span>🏢 Projects</span>
-              <span class="count" id="count-projects">2</span>
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" data-category="icons" onclick="filterByCategory('icons')">
-              <span>🎯 Icons</span>
-              <span class="count" id="count-icons">2</span>
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" data-category="fonts" onclick="filterByCategory('fonts')">
-              <span>🔤 Fonts</span>
-              <span class="count" id="count-fonts">2</span>
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" data-category="images" onclick="filterByCategory('images')">
-              <span>🖼️ Images</span>
-              <span class="count" id="count-images">2</span>
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" data-category="color" onclick="filterByCategory('color')">
-              <span>🎨 Color Tools</span>
-              <span class="count" id="count-color">1</span>
+            <a class="nav-link" data-category="agent-skills" onclick="filterByCategory('agent-skills')">
+              <span>🤖 Agent Skills</span>
+              <span class="count" id="count-agent-skills">0</span>
             </a>
           </li>
           <li class="nav-item">
             <a class="nav-link" data-category="css" onclick="filterByCategory('css')">
               <span>📱 CSS Frameworks</span>
               <span class="count" id="count-css">1</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="color" onclick="filterByCategory('color')">
+              <span>🎨 Color Tools</span>
+              <span class="count" id="count-color">1</span>
             </a>
           </li>
           <li class="nav-item">
@@ -645,9 +627,39 @@
             </a>
           </li>
           <li class="nav-item">
+            <a class="nav-link" data-category="fonts" onclick="filterByCategory('fonts')">
+              <span>🔤 Fonts</span>
+              <span class="count" id="count-fonts">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="icons" onclick="filterByCategory('icons')">
+              <span>🎯 Icons</span>
+              <span class="count" id="count-icons">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="images" onclick="filterByCategory('images')">
+              <span>🖼️ Images</span>
+              <span class="count" id="count-images">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
             <a class="nav-link" data-category="inspiration" onclick="filterByCategory('inspiration')">
               <span>✨ Inspiration</span>
               <span class="count" id="count-inspiration">0</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="projects" onclick="filterByCategory('projects')">
+              <span>🏢 Projects</span>
+              <span class="count" id="count-projects">2</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="video-tools" onclick="filterByCategory('video-tools')">
+              <span>🎬 Video Tools</span>
+              <span class="count" id="count-video-tools">0</span>
             </a>
           </li>
         </ul>
@@ -770,7 +782,9 @@
         'css': 'CSS Frameworks',
         'design-reads': 'Design Reads',
         'tools': 'Design Tools',
-        'inspiration': 'Inspiration'
+        'inspiration': 'Inspiration',
+        'agent-skills': 'Agent Skills',
+        'video-tools': 'Video Tools'
       };
 
       const licenses = resource.licenses.map(l => {
@@ -867,7 +881,9 @@
         'css': 'CSS Frameworks',
         'design-reads': 'Design Reads',
         'tools': 'Design Tools',
-        'inspiration': 'Inspiration'
+        'inspiration': 'Inspiration',
+        'agent-skills': 'Agent Skills',
+        'video-tools': 'Video Tools'
       };
       document.getElementById('mainTitle').textContent = titles[category];
 
