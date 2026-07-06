@@ -417,9 +417,184 @@
     ],
     "tags": [
       "ci",
-      "github-actions",
       "devops",
+      "github-actions",
+      "inspiration",
+      "landing",
       "saas"
+    ]
+  },
+  {
+    "id": "rendley",
+    "name": "Rendley",
+    "category": "inspiration",
+    "description": "AI video editor built for marketing teams. Give it raw footage and a brief, and it cuts clips, adds captions, generates B-roll, and assembles a finished edit.",
+    "url": "https://rendley.com/#pricing",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "AI Video Editor",
+      "Best For": "Marketing teams",
+      "Free Tier": "Yes / trial",
+      "Platform": "Web"
+    },
+    "useCases": [
+      {
+        "title": "Edit from a Brief",
+        "desc": "Type a prompt or brief and let the AI assemble clips, cuts, and B-roll."
+      },
+      {
+        "title": "Polish Demo Videos",
+        "desc": "Clean up raw footage, add captions, and generate supporting clips."
+      }
+    ],
+    "tags": [
+      "ai",
+      "editing",
+      "inspiration",
+      "landing",
+      "marketing",
+      "video"
+    ]
+  },
+  {
+    "id": "product-design-psychology",
+    "name": "Product Design Psychology",
+    "category": "design-reads",
+    "description": "A practical guide to the psychology behind landing UX and product design decisions. Covers behavioral patterns, cognitive load, and how copy shapes user choices.",
+    "url": "https://productdesignpsychology.com/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Type": "Design guide",
+      "Focus": "Landing UX & product decisions",
+      "Format": "Web articles",
+      "Price": "Free"
+    },
+    "useCases": [
+      {
+        "title": "Guide UX/Copy Decisions",
+        "desc": "Reference principles when choosing layout, messaging, and interaction patterns for landing pages."
+      },
+      {
+        "title": "Improve Conversion",
+        "desc": "Apply behavioral insights to make calls-to-action and flows clearer."
+      }
+    ],
+    "tags": [
+      "ux",
+      "design",
+      "copywriting",
+      "psychology"
+    ]
+  },
+  {
+    "id": "shots-so",
+    "name": "Shots.so",
+    "category": "tools",
+    "description": "Browser-based mockup tool for framing product screenshots inside realistic devices. Quick way to turn app UI into polished marketing images.",
+    "url": "https://shots.so/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Mockup generator",
+      "Best For": "Device-framed screenshots",
+      "Platform": "Web",
+      "Price": "Free tier + paid"
+    },
+    "useCases": [
+      {
+        "title": "Create Listing Images",
+        "desc": "Turn raw screenshots into device-framed visuals for product pages and stores."
+      },
+      {
+        "title": "Social Cards",
+        "desc": "Generate shareable preview images for launches and announcements."
+      }
+    ],
+    "tags": [
+      "mockup",
+      "screenshot",
+      "landing",
+      "inspiration",
+      "marketing"
+    ]
+  },
+  {
+    "id": "rotato",
+    "name": "Rotato",
+    "category": "tools",
+    "description": "3D device mockup and animation tool. Rotate and animate devices for product videos and hero visuals with a library of templates.",
+    "url": "https://rotato.app/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "3D mockup + animation",
+      "Best For": "Animated product videos",
+      "Platform": "macOS + Web templates",
+      "Price": "Free trial + Pro"
+    },
+    "useCases": [
+      {
+        "title": "Animated Mockups",
+        "desc": "Produce device-framed motion graphics for hero videos and demos."
+      },
+      {
+        "title": "Hero Visuals",
+        "desc": "Build standout product shots for landing pages without 3D skills."
+      }
+    ],
+    "tags": [
+      "mockup",
+      "video",
+      "3d",
+      "landing",
+      "inspiration"
+    ]
+  },
+  {
+    "id": "3d-book-css-generator",
+    "name": "3D Book Image CSS Generator",
+    "category": "tools",
+    "description": "Free web generator that turns a flat cover image into an animated 3D book with pure HTML/CSS. Useful for docs, landing pages, and lead magnets.",
+    "url": "https://scastiel.dev/3dbook",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Type": "CSS generator",
+      "Best For": "3D book/cover visuals",
+      "Output": "HTML/CSS embed",
+      "Price": "Free"
+    },
+    "useCases": [
+      {
+        "title": "Docs Visuals",
+        "desc": "Generate 3D book mockups for guides, ebooks, or documentation pages."
+      },
+      {
+        "title": "Landing Assets",
+        "desc": "Embed lightweight, animated cover graphics without external images."
+      }
+    ],
+    "tags": [
+      "generator",
+      "css",
+      "3d",
+      "landing",
+      "inspiration"
     ]
   }
 ]

@@ -1,6 +1,12 @@
 {
+  "3d": [
+    "tools"
+  ],
   "accessibility": [
     "color"
+  ],
+  "ai": [
+    "inspiration"
   ],
   "book": [
     "design-reads"
@@ -33,6 +39,15 @@
   "contrast": [
     "color"
   ],
+  "copywriting": [
+    "design-reads"
+  ],
+  "css": [
+    "tools"
+  ],
+  "design": [
+    "design-reads"
+  ],
   "design-system": [
     "projects",
     "tools"
@@ -40,6 +55,9 @@
   "devops": [
     "inspiration",
     "projects"
+  ],
+  "editing": [
+    "inspiration"
   ],
   "enterprise": [
     "projects"
@@ -53,6 +71,9 @@
   "fundamentals": [
     "design-reads"
   ],
+  "generator": [
+    "tools"
+  ],
   "git": [
     "projects"
   ],
@@ -65,8 +86,23 @@
   "high-resolution": [
     "images"
   ],
+  "inspiration": [
+    "inspiration",
+    "tools"
+  ],
+  "landing": [
+    "inspiration",
+    "tools"
+  ],
+  "marketing": [
+    "inspiration",
+    "tools"
+  ],
   "minimal": [
     "icons"
+  ],
+  "mockup": [
+    "tools"
   ],
   "modern": [
     "icons"
@@ -88,11 +124,17 @@
   "prototyping": [
     "tools"
   ],
+  "psychology": [
+    "design-reads"
+  ],
   "responsive": [
     "css"
   ],
   "saas": [
     "inspiration"
+  ],
+  "screenshot": [
+    "tools"
   ],
   "stock": [
     "images"
@@ -118,6 +160,10 @@
   "ux": [
     "design-reads",
     "projects"
+  ],
+  "video": [
+    "inspiration",
+    "tools"
   ],
   "videos": [
     "images"
