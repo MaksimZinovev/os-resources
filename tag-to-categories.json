@@ -1,0 +1,132 @@
+{
+  "accessibility": [
+    "color"
+  ],
+  "book": [
+    "design-reads"
+  ],
+  "branding": [
+    "fonts"
+  ],
+  "browser": [
+    "projects"
+  ],
+  "cdn": [
+    "fonts",
+    "icons"
+  ],
+  "ci": [
+    "inspiration"
+  ],
+  "collaboration": [
+    "tools"
+  ],
+  "commercial": [
+    "images"
+  ],
+  "community": [
+    "projects"
+  ],
+  "components": [
+    "css"
+  ],
+  "contrast": [
+    "color"
+  ],
+  "design-system": [
+    "projects",
+    "tools"
+  ],
+  "devops": [
+    "inspiration",
+    "projects"
+  ],
+  "enterprise": [
+    "projects"
+  ],
+  "firefox": [
+    "projects"
+  ],
+  "free": [
+    "images"
+  ],
+  "fundamentals": [
+    "design-reads"
+  ],
+  "git": [
+    "projects"
+  ],
+  "github-actions": [
+    "inspiration"
+  ],
+  "grid": [
+    "css"
+  ],
+  "high-resolution": [
+    "images"
+  ],
+  "minimal": [
+    "icons"
+  ],
+  "modern": [
+    "icons"
+  ],
+  "ofl": [
+    "fonts"
+  ],
+  "photos": [
+    "images"
+  ],
+  "popular": [
+    "css",
+    "fonts",
+    "icons"
+  ],
+  "print": [
+    "fonts"
+  ],
+  "prototyping": [
+    "tools"
+  ],
+  "responsive": [
+    "css"
+  ],
+  "saas": [
+    "inspiration"
+  ],
+  "stock": [
+    "images"
+  ],
+  "stroke": [
+    "icons"
+  ],
+  "svg": [
+    "icons"
+  ],
+  "themes": [
+    "color"
+  ],
+  "typography": [
+    "fonts"
+  ],
+  "ui": [
+    "tools"
+  ],
+  "usability": [
+    "design-reads"
+  ],
+  "ux": [
+    "design-reads",
+    "projects"
+  ],
+  "videos": [
+    "images"
+  ],
+  "wcag": [
+    "color"
+  ],
+  "webfont": [
+    "fonts",
+    "icons"
+  ]
+}

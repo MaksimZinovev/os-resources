@@ -369,6 +369,7 @@
     .badge-mit { background: rgba(137, 87, 229, 0.2); color: #a371f7; }
     .badge-cc { background: rgba(247, 129, 102, 0.2); color: #f78166; }
     .badge-oss { background: rgba(88, 166, 255, 0.2); color: #58a6ff; }
+      .badge-commercial { background: rgba(187, 128, 9, 0.25); color: #e3b341; }
 
     /* How to Use Section */
     .how-to-use {
@@ -643,6 +644,12 @@
               <span class="count" id="count-tools">1</span>
             </a>
           </li>
+          <li class="nav-item">
+            <a class="nav-link" data-category="inspiration" onclick="filterByCategory('inspiration')">
+              <span>✨ Inspiration</span>
+              <span class="count" id="count-inspiration">0</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </aside>
@@ -915,6 +922,28 @@
           { title: 'Design Systems', desc: 'Build and maintain component libraries for team consistency.' }
         ],
         tags: ['ui', 'prototyping', 'collaboration', 'design-system']
+      },
+
+      // INSPIRATION
+      {
+        id: 'blacksmith',
+        name: 'Blacksmith',
+        category: 'inspiration',
+        description: 'Hosted GitHub Actions runners that make CI faster. A drop-in replacement for GitHub-hosted runners, built for teams shipping from GitHub, with a free tier and usage-based pricing.',
+        url: 'https://www.blacksmith.sh/',
+        screenshot: '',
+        licenses: ['free', 'commercial'],
+        specs: {
+          'Type': 'Hosted CI Runners',
+          'Free Tier': 'Yes ($0)',
+          'Best For': 'GitHub Actions teams',
+          'Setup': 'Drop-in replacement'
+        },
+        useCases: [
+          { title: 'Faster CI Builds', desc: 'Swap GitHub-hosted runners for Blacksmith to cut job wait and run times.' },
+          { title: 'Audience Copy Reference', desc: 'Study a landing page that targets GitHub Actions users directly and crisply.' }
+        ],
+        tags: ['ci', 'github-actions', 'devops', 'saas']
       }
     ];
 
@@ -989,11 +1018,12 @@
         'color': 'Color Tools',
         'css': 'CSS Frameworks',
         'design-reads': 'Design Reads',
-        'tools': 'Design Tools'
+        'tools': 'Design Tools',
+        'inspiration': 'Inspiration'
       };
 
       const licenses = resource.licenses.map(l => {
-        const labels = { 'free': 'Free', 'mit': 'MIT', 'cc': 'CC', 'oss': 'Open Source' };
+        const labels = { 'free': 'Free', 'mit': 'MIT', 'cc': 'CC', 'oss': 'Open Source', 'commercial': 'Commercial' };
         return `<span class="badge badge-${l}">${labels[l] || l}</span>`;
       }).join('');
 
@@ -1085,7 +1115,8 @@
         'color': 'Color Tools',
         'css': 'CSS Frameworks',
         'design-reads': 'Design Reads',
-        'tools': 'Design Tools'
+        'tools': 'Design Tools',
+        'inspiration': 'Inspiration'
       };
       document.getElementById('mainTitle').textContent = titles[category];
 

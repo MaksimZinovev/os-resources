@@ -1,0 +1,425 @@
+[
+  {
+    "id": "mozilla",
+    "name": "Mozilla Design",
+    "category": "projects",
+    "description": "Makers of Firefox browser with dedicated UX blog showcasing open source design principles and community-driven development.",
+    "url": "https://blog.mozilla.org/ux/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "free"
+    ],
+    "specs": {
+      "Platform": "Web",
+      "Focus": "Browser UX",
+      "Community": "Active"
+    },
+    "useCases": [
+      {
+        "title": "Learn UX Patterns",
+        "desc": "Study real-world browser UX decisions and design system approaches."
+      },
+      {
+        "title": "Open Source Contribution",
+        "desc": "Contribute to Firefox design through their open design process."
+      }
+    ],
+    "tags": [
+      "ux",
+      "browser",
+      "community",
+      "firefox"
+    ]
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab Design",
+    "category": "projects",
+    "description": "DevOps platform with comprehensive UX team, design system documentation, and open design collaboration process.",
+    "url": "https://design.gitlab.com/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "mit"
+    ],
+    "specs": {
+      "Platform": "Web",
+      "Focus": "DevOps UX",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Design System Reference",
+        "desc": "Learn from their comprehensive Pajamas design system documentation."
+      },
+      {
+        "title": "Research Repository",
+        "desc": "Access their UX research and usability studies for insights."
+      }
+    ],
+    "tags": [
+      "devops",
+      "design-system",
+      "enterprise",
+      "git"
+    ]
+  },
+  {
+    "id": "fontawesome",
+    "name": "FontAwesome",
+    "category": "icons",
+    "description": "The iconic font and CSS toolkit with thousands of vector icons. Industry standard for web iconography with CDN support.",
+    "url": "https://fontawesome.com/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "cc"
+    ],
+    "specs": {
+      "Price": "Free tier available",
+      "Icons": "10,000+",
+      "Formats": "SVG, Webfont"
+    },
+    "useCases": [
+      {
+        "title": "Quick Icon Implementation",
+        "desc": "Drop in via CDN and use immediately in any web project."
+      },
+      {
+        "title": "UI Consistency",
+        "desc": "Maintain visual consistency across applications with one icon library."
+      }
+    ],
+    "tags": [
+      "svg",
+      "webfont",
+      "cdn",
+      "popular"
+    ]
+  },
+  {
+    "id": "tabler-icons",
+    "name": "Tabler Icons",
+    "category": "icons",
+    "description": "Open source SVG icons in a visually consistent pixel-perfect style. MIT licensed with 5,000+ icons.",
+    "url": "https://tabler.io/icons",
+    "screenshot": "",
+    "licenses": [
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Icons": "5,000+",
+      "License": "MIT"
+    },
+    "useCases": [
+      {
+        "title": "Clean UI Design",
+        "desc": "Use consistent stroke-based icons for modern interface design."
+      },
+      {
+        "title": "Custom Styling",
+        "desc": "Easily customize colors and sizes with pure SVG code."
+      }
+    ],
+    "tags": [
+      "svg",
+      "minimal",
+      "modern",
+      "stroke"
+    ]
+  },
+  {
+    "id": "google-fonts",
+    "name": "Google Fonts",
+    "category": "fonts",
+    "description": "Free web fonts library with 1,500+ open source fonts. Easy integration with Google CDN and font pairing suggestions.",
+    "url": "https://fonts.google.com/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Fonts": "1,500+",
+      "Delivery": "CDN"
+    },
+    "useCases": [
+      {
+        "title": "Web Typography",
+        "desc": "Add beautiful typography to any website with one line of code."
+      },
+      {
+        "title": "Font Pairing",
+        "desc": "Use built-in suggestions for harmonious font combinations."
+      }
+    ],
+    "tags": [
+      "webfont",
+      "cdn",
+      "typography",
+      "popular"
+    ]
+  },
+  {
+    "id": "league-of-movable-type",
+    "name": "League of Movable Type",
+    "category": "fonts",
+    "description": "Pioneer open source font foundry offering high-quality typefaces for digital and print design projects.",
+    "url": "https://www.theleagueofmoveabletype.com/",
+    "screenshot": "",
+    "licenses": [
+      "oss",
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Focus": "Quality Fonts",
+      "License": "OFL"
+    },
+    "useCases": [
+      {
+        "title": "Premium Typography",
+        "desc": "Access professionally designed fonts without licensing costs."
+      },
+      {
+        "title": "Brand Identity",
+        "desc": "Build unique brand identity with distinctive open source typefaces."
+      }
+    ],
+    "tags": [
+      "typography",
+      "branding",
+      "print",
+      "ofl"
+    ]
+  },
+  {
+    "id": "unsplash",
+    "name": "Unsplash",
+    "category": "images",
+    "description": "High-resolution photos from creators worldwide. Free to use for any purpose without attribution required.",
+    "url": "https://unsplash.com/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Media": "Photos",
+      "License": "Unsplash License"
+    },
+    "useCases": [
+      {
+        "title": "Marketing Materials",
+        "desc": "Source high-quality images for presentations, ads, and social media."
+      },
+      {
+        "title": "Web Design",
+        "desc": "Find beautiful hero images and background photos instantly."
+      }
+    ],
+    "tags": [
+      "photos",
+      "stock",
+      "free",
+      "high-resolution"
+    ]
+  },
+  {
+    "id": "pexels",
+    "name": "Pexels",
+    "category": "images",
+    "description": "Free stock photos and videos shared by talented creators. Licensed under Pexels license for commercial use.",
+    "url": "https://www.pexels.com/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Media": "Photos & Videos",
+      "License": "Pexels License"
+    },
+    "useCases": [
+      {
+        "title": "Video Content",
+        "desc": "Access free stock video footage for marketing and presentations."
+      },
+      {
+        "title": "Commercial Projects",
+        "desc": "Use freely in client work without attribution requirements."
+      }
+    ],
+    "tags": [
+      "photos",
+      "videos",
+      "stock",
+      "commercial"
+    ]
+  },
+  {
+    "id": "leonardo",
+    "name": "Leonardo by Adobe",
+    "category": "color",
+    "description": "Color contrast and accessibility tool from Adobe. Generate accessible color palettes that meet WCAG standards.",
+    "url": "https://leonardocolor.io/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "Focus": "Accessibility",
+      "By": "Adobe"
+    },
+    "useCases": [
+      {
+        "title": "Accessible Design",
+        "desc": "Create color systems that meet WCAG contrast requirements."
+      },
+      {
+        "title": "Theme Generation",
+        "desc": "Generate coherent color themes from a key color."
+      }
+    ],
+    "tags": [
+      "accessibility",
+      "wcag",
+      "contrast",
+      "themes"
+    ]
+  },
+  {
+    "id": "bootstrap",
+    "name": "Bootstrap",
+    "category": "css",
+    "description": "Most popular CSS framework for building responsive websites. Comprehensive components, grid system, and JavaScript plugins.",
+    "url": "https://getbootstrap.com/",
+    "screenshot": "",
+    "licenses": [
+      "mit",
+      "free"
+    ],
+    "specs": {
+      "Price": "Free",
+      "License": "MIT",
+      "Components": "50+"
+    },
+    "useCases": [
+      {
+        "title": "Rapid Prototyping",
+        "desc": "Build functional prototypes in hours with pre-built components."
+      },
+      {
+        "title": "Consistent UI",
+        "desc": "Maintain design consistency across large teams and projects."
+      }
+    ],
+    "tags": [
+      "responsive",
+      "components",
+      "grid",
+      "popular"
+    ]
+  },
+  {
+    "id": "dont-make-me-think",
+    "name": "Don't Make Me Think",
+    "category": "design-reads",
+    "description": "Steve Krug's classic book on web usability. Essential reading for understanding intuitive design principles.",
+    "url": "https://www.sensible.com/dmmt.html",
+    "screenshot": "",
+    "licenses": [],
+    "specs": {
+      "Author": "Steve Krug",
+      "Focus": "Usability",
+      "Level": "Beginner"
+    },
+    "useCases": [
+      {
+        "title": "Usability Fundamentals",
+        "desc": "Learn core principles of intuitive interface design."
+      },
+      {
+        "title": "Team Alignment",
+        "desc": "Share common language for discussing usability decisions."
+      }
+    ],
+    "tags": [
+      "usability",
+      "book",
+      "ux",
+      "fundamentals"
+    ]
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "tools",
+    "description": "Collaborative interface design tool with real-time editing. Industry standard for UI/UX design with prototyping capabilities.",
+    "url": "https://www.figma.com/",
+    "screenshot": "",
+    "licenses": [
+      "free"
+    ],
+    "specs": {
+      "Price": "Free tier available",
+      "Platform": "Web, Desktop",
+      "Collaboration": "Real-time"
+    },
+    "useCases": [
+      {
+        "title": "UI Design",
+        "desc": "Create pixel-perfect interfaces with powerful vector tools."
+      },
+      {
+        "title": "Design Systems",
+        "desc": "Build and maintain component libraries for team consistency."
+      }
+    ],
+    "tags": [
+      "ui",
+      "prototyping",
+      "collaboration",
+      "design-system"
+    ]
+  },
+  {
+    "id": "blacksmith",
+    "name": "Blacksmith",
+    "category": "inspiration",
+    "description": "Hosted GitHub Actions runners that make CI faster. A drop-in replacement for GitHub-hosted runners, built for teams shipping from GitHub, with a free tier and usage-based pricing.",
+    "url": "https://www.blacksmith.sh/",
+    "screenshot": "",
+    "licenses": [
+      "free",
+      "commercial"
+    ],
+    "specs": {
+      "Type": "Hosted CI Runners",
+      "Free Tier": "Yes ($0)",
+      "Best For": "GitHub Actions teams",
+      "Setup": "Drop-in replacement"
+    },
+    "useCases": [
+      {
+        "title": "Faster CI Builds",
+        "desc": "Swap GitHub-hosted runners for Blacksmith to cut job wait and run times."
+      },
+      {
+        "title": "Audience Copy Reference",
+        "desc": "Study a landing page that targets GitHub Actions users directly and crisply."
+      }
+    ],
+    "tags": [
+      "ci",
+      "github-actions",
+      "devops",
+      "saas"
+    ]
+  }
+]
